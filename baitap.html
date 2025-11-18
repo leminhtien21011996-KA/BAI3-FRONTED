@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BÀI TẬP </title>
+</head>
+
+<body>
+    <h2>Câu 1 : Bài tập về iframe</h2>
+    <p><b>Yêu cầu : </b> Vào trang google.map, tìm một địa điểm yêu thích và nhúng thẻ iframe của google map vào
+        website. Để hiển thị được như sau:</p>
+    <p><b>Lưu ý :</b> Thử tự lên google tìm hiểu cách nhúng bản đồ vào website.</p>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d464.0863059375713!2d109.02643279571532!3d11.602317605584194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3170cf8a39523401%3A0x9e6d563b10e7c187!2zQ-G6r3QgVMOzYyBOYW0gVHLhu41uZyBIaeG6v3U!5e0!3m2!1svi!2s!4v1759752875044!5m2!1svi!2s"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h2>Câu 2: Bài tập về form</h2>
+    <p><b>Yêu cầu : </b> Tạo form <b>đăng ký</b> như form bên dưới. Phải có cả thẻ form bọc bên ngoài Khíc click vào thẻ
+        label thì phải focus vào đúng ô tương ứng với label đó . Các ô input yêu cầu phải nhập đúng nọi dung mới cho
+        Đăng ký. </p>
+    <form action="https://www.w3schools.com/action_page.php" target="_self" method="get" autocomplete="on" novalidate>
+        <label for="fullname">Họ tên: </label> <br>
+        <input type="text" name="ho_ten" id="fullname" required placeholder="Ví dụ : levana"><br>
+        <label for="email">Email</label><br>
+        <input type="email" name="mail" id="email" required placeholder="Ví dụ : levana@gmail.com"><br>
+        <label for="password">Mật Khẩu</label><br>
+        <input type="password" name="mat_khau" id="password" required ><br>
+        <button>Đăng ký</button>
+        <br>
+    </form>
+
+    <p><b>Yêu cầu :</b>Tạo form <b>tìm kiếm </b> như dưới đây:(Phải có cả thẻ form bọc bên ngoài. Phải nhập nội dung mới cho bấm tìm kiếm.)</p>
+        <form action="https://www.w3schools.com/action_page.php" target="_blank" method="get">
+<input name="noidungtimkiem" id="find" placeholder="Nhập nội dung tìm kiếm..." required ></input>
+<input type="submit" name="" id="" value="Tìm kiếm">
+        </form>
+
+        <h2>Câu 3 : Bài tập để ôn lại kiến thức về form</h2>
+        <p><b>Yêu cầu:</b> Vẽ lại các thẻ dưới đây :</p>
+        
+        <form action="https://www.w3schools.com/action_page.php" target="_self" method="get">
+            <p><b>- Thẻ input:</b></p>
+<label for="text">Kiểu text:</label> <br>
+<input type="text" name="vanban" id="text" required placeholder="Nhập họ tên .."><br><br>
+<label for="email">Kiểu email:</label><br>
+<input type="email" name="mail" id="email" required placeholder="Nhập email.."><br><br>
+<label for="password">Kiểu password:</label><br>
+<input type="password" name="matkhau" id="password"><br><br>
+<label for="number">Kiểu number:</label> <br>
+<input type="number" name="so" id="number"> <br><br>
+<label for="date"> Kiểu date:</label><br>
+<input type="date" name="ngaythangnam" id="date"><br><br>
+<label for="time">Kiểu time:</label><br>
+<input type="time" name="thoigian" id="time"><br><br>
+<label for="file">Kiểu file: </label><br>
+<input type="file" name="tep" id="file"><br><br>
+<label for="radio">Kiểu radio</label><br>
+<input type="radio" name="gioitinh" id="nam">
+<label for="nam">Nam</label><br>
+<input type="radio" name="gioitinh" id="nu">
+<label for="nu">Nữ</label><br>
+<input type="radio" name="gioitinh" id="khac">
+<label for="khac">Khác</label><br><br>
+<label for="range">Kiểu range: <br> Âm lượng(min=0 và max=100)</label> <br>
+<input type="range" name="amluong" id="range" min="0" max="100"> <br><br>
+<label for="color"> Kiểu color:</label><br>
+<input type="color" name="mausac" id="color"><br><br>
+
+<p><b>- Thẻ select:</b></p>
+<label for="skin">Chon danh mục : </label><br>
+<select name="trangphuc" id="skin" size="1" >
+<option value="quan">Quần</option>
+<option value="ao">Áo</option>
+<option value="mu">Mũ</option>
+</select><br><br>
+<p><b>- thẻ textarea(có cols = 30 và rows=10 ):</b></p>
+<textarea name="comment" id="" rows="10" cols="30" maxlength="2000"></textarea><br><br>
+<button>Hoàn thành </button>
+        </form>
+</body>
+
+</html>

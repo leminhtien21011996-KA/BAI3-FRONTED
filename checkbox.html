@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="https://www.w3schools.com/action_page.php" target="_blank">
+        <p>ngôn ngữ lập trình bạn đã học : </p>
+        <input type="checkbox" name="language" id="ngonNguC" value="c">
+        <label for="ngonNguC">Ngôn Ngữ C</label><br>
+        <input type="checkbox" name="language" id="ngonNguJava" value="java">
+        <label for="ngonNguJava">Ngôn Ngữ Java</label><br>
+        <input type="checkbox" name="language" id="ngonNguPhp" value="php">
+        <label for="ngonNguPhp">ngôn ngữ PHP</label> <br>
+        <br>
+
+        <input type="submit" value="Gửi">
+
+
+    </form>
+    <form action="https://www.w3schools.com/action_page.php" target="_blank">
+        <p>chọn ngôn ngữ bạn thích nhất : </p>
+        <input type="radio" name="language" id="ngonNguC" value="c">
+        <label for="ngonNguC">Ngôn Ngữ C</label><br>
+        <input type="radio" name="language" id="ngonNguJava" value="java">
+        <label for="ngonNguJava">Ngôn Ngữ Java</label><br>
+        <input type="radio" name="language" id="ngonNguPhp" value="php">
+        <label for="ngonNguPhp">ngôn ngữ PHP</label> <br>
+        <br>
+
+        <input type="submit" value="Gửi">
+
+    </form>
+    <br>
+    <!-- min là giá trị thấp nhất , mã là giá trị cao nhất , step là các bậc nhảy  -->
+    <form action="https://www.w3schools.com/action_page.php">
+<input type="range" name="volumn" id="" min="0" max="100" step="5">
+<br>
+<br>
+        <button>Gửi</button>
+    </form>
+    <br>
+    <!-- color-->
+    <form action="https://www.w3schools.com/action_page.php">
+<input type="color" name="color" id="">
+<br>
+        <button>Gửi</button>
+    </form>
+<!-- Các giá trị trong thẻ input : 
+ -value: để chỉ định giá trị ban đầu cho trường đầu vào 
+ - readonly : xác định trường đầu vào chỉ đọc , giá trị sẽ được gủi khi gửi biểu mẫu
+ - disabled: sẽ không đc gửi lên biểu mẫu
+ - maxlenght: giới hạn số lượng kí tự đầu vào 
+ - min,max: giới hạn số lượng 
+ - multiple : xác định rằng người dùng được phép nhập nhiều hơn 1 giá trị đầu vào . (file,email)
+ - placeholder : gợi ý nhập 
+ - required: phải được điền bắt buộc điền 
+
+-->
+ <form action="https://www.w3schools.com/action_page.php">
+<input type="text" name="ho_ten" value="" maxlength="10" required><br>
+<input type="text" name="cccd" value="0123456789" readonly ><br>
+<input type="email" name="email" id="" value="leminhtien1996@gmail.com" disabled> <br>
+<input type="number" name="so_luong" id="" min="1" max="99" required><br>
+<input type="text" name="ho_ten" id="" placeholder="nhập họ tên vào đây">
+
+
+
+
+
+
+<button>Gửi</button>
+ </form>
+
+
+
+</body>
+</html>

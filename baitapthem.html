@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid #0a0a0a;
+        }
+
+        th,
+        td {
+            padding: 10px;
+        }
+    </style>
+    <h1>Đăng ký thành viên </h1>
+    <form action="https://www.w3schools.com/action_page.php" target="_self" method="get">
+    <table>
+        <tbody>
+            <tr>
+                <td> <label for="fullname">Họ Tên :</label></td>
+                <td>
+                    <input type="text" name="hoten" id="fullname" required placeholder="Vui long nhập họ tên" >
+                </td>
+            </tr>
+            <tr>
+                <td><label for="password">Mật Khẩu</label></td>
+                <td>
+                    <input type="password" name="matkhau" id="password" required placeholder="Vui lòng nhập mật khẩu ">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="sex">Giới Tính</label></td>
+                <td>
+                    <input type="radio" name="gioitinh" id="sex">
+                    <label for="Nam">Nam</label>
+                    <input type="radio" name="gioitinh" id="sex">
+                    <label for="Nu">Nữ</label>
+                    <input type="radio" name="khac" id="sex">
+                    <label for="khac">Khác</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="sothich">Sở thích</label></td>
+                <td>
+                    <input type="checkbox" name="" id="sothich">
+                    <label for="xemphim">Xem Phim</label><br>
+                    <input type="checkbox" name="" id="sothich">
+                    <label for="docsach">Đọc sách</label><br>
+                    <input type="checkbox" name="" id="sothich">
+                    <label for="nghenhac">Nghe Nhạc</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="tukhoa">Từ Khóa tìm kiếm</label></td>
+                <td>
+                    <input type="text" name="keyword" id="tukhoa">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="gioithieu">Giới thiệu bản thân:</label></td>
+                <td>
+                    <textarea name="" id="gioithieu" cols="70" rows="10" placeholder="xin chào , tôi tên Cường ..."></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="email">Email có thể liên hệ :</label></td>
+                <td>
+                    <input type="email" name="mail" id="email">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="dcwweb">Địa chỉ ưeb của bạn:</label></td>
+                <td>
+                    <input type="text" name="" id="dcwweb">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="phonenumber">Số điện thoại :</label></td>
+                <td>
+                    <input type="number" name="" id="phonenumber" maxlength="10">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="loaithoigian">Các loại thời gian</label>
+                </td>
+                <td>
+                <p><b>Ngày tháng</b></p>
+                <label for="day">Chọn ngày</label>
+                <input type="date" name="ngay" id="day"><br>
+                <label for="thang">Chọn tháng</label>
+                <input type="month" name="thang" id="thang"><br>
+                <label for="tuan">Chọn tuần</label>
+                <input type="week" name="tuan" id="tuan"><br><br>
+                <p><b>Giờ</b></p>
+                <label for="gio">Chọn giờ</label>
+                <input type="time" name="gio" id="gio"><br>
+                <label for="ngaygio">Chọn cả ngày + giờ</label>
+                <input type="datetime-local" name="ngaygio" id="ngaygio">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="color">Màu yêu thích</label></td>
+                <td>
+                    <input type="color" name="mauyeuthic" id="color">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="live">Bạn đang sinh sống ở TP/Tỉnh nào ?</label></td>
+                <td><input type="text" name="" id="live" ></td>
+            </tr>
+        </tbody>
+    </table>
+    <p>
+        <button>Hoàn thành</button>
+    </p>
+    </form>
+</body>
+
+
+</html>

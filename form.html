@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- thẻ form dùng để thu thập thông tin đầu vào của người dùng 
+     -action : xác định hành động sẽ được thực hiện khi biểu mẫu đc gửi. đó là link bên backend sẽ được gửi lên
+     - target: kieu _blank hay _seft trả về trang mới hay trang hiện tại
+     - method : GET(nối dữ liệu mẫu vào url , theo cặp name/value, không nên nối mật khẩu tài khoản, giới hạn 2048 kí tự) ,POST(nó không hiện trên URL,không iowis hạn về kí tự )
+     - autocomplete: bật tắt lịch sử nhập 
+     - navalidate: xác thực kiểu dữ liệu đầu vào . nếu thêm vào thì không hợp lệ cũng đc
+     - -->
+     <!-- label là nhãn trước ô input xác định tên ô, for là để focus id khi nhấn vào label nó sẽ focus tới input -->
+     
+     <form action="https://www.w3schools.com/action_page.php" target="_self" method="get" autocomplete="off" novalidate >
+
+        <label for="fullname">Họ Tên</label>
+        <input id="fullname" name="ho_ten" type="text"  >
+       <!-- thẻ select/option thì sẽ hiển thị các option cho ta chọn thêm từ selected trc option để chọn màu mặc định, name là cái mặc định gửi lên còn value là cái để gửi lên (chú k phải gửi lên cái màu), size là số lượgn hiển thị trên trang web , multiple là có thể chọn nhiều màu(method là get)   -->
+        <label for="">Màu sắc :</label>
+        <select name="color" id="" size="3" multiple>
+            <option value="yellow">Màu Vàng</option>
+            <option selected value="red">Màu Đỏ</option>
+            <option value="black">Màu Đen</option>
+        </select>
+
+         <input type="submit" value="Gửi">
+<!-- textarea để nhập dữ liệu nhiều dòng, row là thể hiện số dòng trong khung ,col là chỉ định chiều rộng của ô text đó   -->
+<br>
+         <textarea name="note" id="note" rows="5" cols="40"></textarea>
+
+         <input type="submit" value="Gửi">
+          <!-- button có thể dùng cho nhiều nơi còn submit trong input chỉ sử dụng trong form -->
+          <button>Gửi</button>
+<!-- input type: 
+- text: nhập text
+- email: nhập email
+- password : dùng nhập mk
+- number : dùng nhập số k nhập chữ
+- date : chọn năm tháng ngày 
+- time : dùng để chọn giờ phút giây 
+- datetime-local: dùng để chọn ngày tháng năm giờ phút giây 
+- file: dùng tải file lên 
+- checkbox: các hộp kiểm cho phép người dùng chọn Không haowjc nhiều tùy chọn trong số các lựa chọn  
+- radio : các nút chỉ cho chọn 1 trong số các lựa chọn 
+- range: tạo thanh trượt giá trị phạm vi từ 1 - 100 
+- color : dùng để chọn màu sắc
+-->
+<p>type number</p>
+<input type="number">
+<p>type text</p>
+<input type="text" >
+<p>type mail</p>
+<input type="email">
+<p>type date</p>
+<input type="date">
+<p>type time</p>
+<input type="time">
+<p>type datetime-local</p>
+<input type="datetime-local">
+<p>type file</p>
+<input type="file">
+<p>type checkbox</p>
+<input type="checkbox">
+
+
+
+
+     </form>
+</body>
+</html>
